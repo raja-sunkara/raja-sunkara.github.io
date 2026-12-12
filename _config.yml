@@ -205,6 +205,9 @@ collections:
   projects:
     output: true
     permalink: /:collection/:title/
+  convex_optimization:
+    output: true
+    permalink: /convex-optimization/:title/
 
 announcements:
   enabled: true
