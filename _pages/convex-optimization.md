@@ -12,11 +12,12 @@ These are my reading notes for Ryan Tibshirani's **Convex Optimization** course 
 Each page follows the lecture in order and includes the definitions, proofs and worked examples, with timestamps so you can jump to that part of the video.
 
 Official course materials (slides, scribe notes, homeworks) are on the [course website](https://www.stat.cmu.edu/~ryantibs/convexopt/).
-Supplementary books: Boyd & Vandenberghe, *Convex Optimization*, and Rockafellar, *Convex Analysis*.
+Supplementary books: Boyd & Vandenberghe, _Convex Optimization_, and Rockafellar, _Convex Analysis_.
 
 ## Lectures
 
 {% assign lectures = site.convex_optimization | sort: "lecture" %}
+
 <ol>
 {% for l in lectures %}
   <li value="{{ l.lecture }}">
